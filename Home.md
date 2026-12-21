@@ -83,7 +83,3 @@ Treat these figures with caution. The hand estimates are my guesses, not measure
 ## Where this leaves me
 
 This experiment does not show that AI copes with a difficult rig, and it does not make my job safe. What it did show is where my time actually went: deciding what to check, reviewing, and verifying on real scenes. The assistant was fast at writing; the costly mistakes, mine and the assistant’s together, happened wherever we skipped specifying or verifying.
-
-**[YOUR NOTE: what you plan to do next, for example repeating the exercise in Unreal, and whether your view of the risk has changed.]**
-
-**[YOUR NOTE: a link to the repository, if you decide to make it public.]**
