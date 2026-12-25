@@ -67,7 +67,6 @@ My log also records 3 hours 15 minutes lost to failures. Three hours of that bel
 
 Treat these figures with caution. The hand estimates are my guesses, not measurements. The assisted times include tests, a config file and documentation that I might not have written by hand. It is three simple checks in one application, done by one person.
 
-**[YOUR NOTE: say whether the 5:30 includes the time logged as lost. I did not know, so I left the question open.]**
 
 ## What I would tell other technical artists
 
