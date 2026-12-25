@@ -6,7 +6,6 @@ I have worked in technical animation for more than twenty years: character rigs,
 
 I asked an AI assistant for an honest answer and got one I did not find comforting. Routine tool writing, such as batch scripts, scene input and output, and glue code, is the part of my skill set most exposed to it. What looked more durable was judgment: deciding what is worth building, how it should be structured, and how to tell whether it works. So I set myself an experiment. I would use the assistant on real technical-animation work, keep a log of every failure and every hour, and see where the work actually became easier or harder.
 
-**[YOUR NOTE: one or two sentences on why this matters to you personally, or what you expected going in.]**
 
 ## A first attempt that was too big
 
